@@ -1,13 +1,13 @@
 const axios = require("axios");
+const { getAccessToken } = require("../utils/auth");
 
 const BASE_URL = "http://4.224.186.213/evaluation-service";
-const TOKEN = "Bearer YOUR_TOKEN";
 
 async function fetchDepots() {
   try {
     const response = await axios.get(`${BASE_URL}/depots`, {
       headers: {
-        Authorization: TOKEN,
+        Authorization: "BEARER "+getAccessToken(),
       },
     });
 
@@ -22,7 +22,7 @@ async function fetchVehicles() {
   try {
     const response = await axios.get(`${BASE_URL}/vehicles`, {
       headers: {
-        Authorization: TOKEN,
+        Authorization: "BEARER "+getAccessToken(),
       },
     });
 
