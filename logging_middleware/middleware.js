@@ -1,4 +1,4 @@
-const { getAccessToken } = require("../vehicle_maintennce_scheduler/utils/auth");
+const { getAccessToken } = require("../utils/auth");
 
 const URL =
   "http://4.224.186.213/evaluation-service/logs";
